@@ -23,7 +23,9 @@
   <div class="container" id="content" style="display: none;">
     <h2>Login</h2>
     <p>Enter your email address and password to continue.</p>
-    <form action="http://localhost:8080/logins/login.php" method="post">
+    <p id="login-error" role="alert" hidden></p>
+    <form action="../logins/login.php" method="post">
+      <input type="hidden" name="csrf_token" id="csrf-token">
       <div class="inputBox">
         <input type="email" id="email" name="email" placeholder="Enter your email" required>
         <label for="email"></label>
@@ -32,10 +34,12 @@
         <input type="password" id="password" name="password" placeholder="Enter your password" minlength="8" autocomplete="current-password" required>
         <label for="password"></label>
       </div>
-      <input type="submit" value="Login">
+      <input type="submit" id="login-submit" value="Login" disabled>
     </form>
+    <p><a href="../logins/register.php">Create a local test account</a></p>
   </div>
   <div>
+    <script src="../js files/login-auth.js" defer></script>
     <script src="../js files/loading.js"></script>
   </div>
 </body>
