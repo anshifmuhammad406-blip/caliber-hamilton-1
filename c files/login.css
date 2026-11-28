@@ -34,6 +34,10 @@ body {
     background: #282727;
 }
 
+.loader-container[hidden] {
+    display: none;
+}
+
 .loader {
     width: 55px;
     height: 55px;

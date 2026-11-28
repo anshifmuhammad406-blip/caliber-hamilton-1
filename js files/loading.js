@@ -5,5 +5,5 @@ if (loader && content) {
     window.setTimeout(() => {
         loader.hidden = true;
         content.style.display = "block";
-    }, 3000);
+    }, 5000);
 }
