@@ -1,0 +1,82 @@
+body{
+    margin: 0;
+    min-height: 100vh;
+    background-image: url("../images/bg.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    font-family: -apple-system, "Segoe UI", Arial, sans-serif;
+}
+
+.container1{
+    position: relative;
+    left: 20px;
+    top: 100px;
+    width: calc(100% - 40px);
+    max-width: 1000px;
+    min-height: 400px;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    padding: 20px;
+    background: rgba(179, 136, 136, 0.85);
+    box-shadow: 0 10px 20px rgba(0,0,0,.3);
+    z-index: 1;
+    box-sizing: border-box;
+}
+
+.card{
+    background-color: rgb(11, 11, 11);
+    border-radius: 8px;
+    overflow: hidden;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    transition: .3s;
+}
+
+.card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-info{
+    padding: 12px 15px;
+    color: #fff;
+}
+
+.card-info h3{
+    margin: 0 0 6px 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.card-info p{
+    margin: 0;
+    font-size: 14px;
+    color: #ccc;
+}
+.card:hover{
+    transform: translateY(-10px);
+    transition: .3s;
+}
+
+@media (max-width: 760px) {
+    .container1 {
+        left: 0;
+        top: 24px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin: 0 auto 48px;
+    }
+}
+
+@media (max-width: 420px) {
+    .container1 {
+        width: calc(100% - 24px);
+        grid-template-columns: 1fr;
+        padding: 12px;
+    }
+}
