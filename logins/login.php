@@ -26,20 +26,45 @@ if (
 }
 
 try {
-    $statement = auth_database()->prepare('SELECT id, email, password_hash FROM users WHERE email = :email');
+    $database = auth_database();
+    $statement = $database->prepare(
+        'SELECT sn, email, password FROM contact WHERE LOWER(email) = LOWER(:email)'
+    );
     $statement->execute(['email' => strtolower(trim($email))]);
-    $user = $statement->fetch();
+    $matches = [];
+    foreach ($statement->fetchAll() as $candidate) {
+        if (is_string($candidate['password']) && password_verify($password, $candidate['password'])) {
+            $matches[] = $candidate;
+        }
+    }
 } catch (Throwable $error) {
     error_log('Local login database error: ' . $error->getMessage());
-    auth_render_message(500, 'Login unavailable', 'The local account database could not be opened.', '../sub htmls/login.html', 'Return to login');
+    auth_render_message(500, 'Login unavailable', 'The MySQL account table could not be opened.', '../sub htmls/login.html', 'Return to login');
 }
 
-if (!$user || !password_verify($password, $user['password_hash'])) {
+if (count($matches) !== 1) {
     auth_render_message(401, 'Login failed', 'Email or password is incorrect.', '../sub htmls/login.html', 'Try again');
 }
 
+$user = $matches[0];
+try {
+    if (password_needs_rehash($user['password'], PASSWORD_DEFAULT)) {
+        $rehash = $database->prepare('UPDATE contact SET password = :password WHERE sn = :id');
+        $rehash->execute([
+            'password' => password_hash($password, PASSWORD_DEFAULT),
+            'id' => $user['sn'],
+        ]);
+    }
+
+    $lastLogin = $database->prepare('UPDATE contact SET last_login_at = CURRENT_TIMESTAMP WHERE sn = :id');
+    $lastLogin->execute(['id' => $user['sn']]);
+} catch (Throwable $error) {
+    error_log('Local login update error: ' . $error->getMessage());
+    auth_render_message(500, 'Login unavailable', 'The login could not be recorded in MySQL.', '../sub htmls/login.html', 'Return to login');
+}
+
 session_regenerate_id(true);
-$_SESSION['user_id'] = (int) $user['id'];
+$_SESSION['user_id'] = (int) $user['sn'];
 $_SESSION['user_email'] = $user['email'];
 unset($_SESSION['csrf_token']);
 header('Location: ../account.php', true, 303);

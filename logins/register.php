@@ -21,25 +21,34 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $error = 'The passwords do not match.';
         } else {
             try {
-                $statement = auth_database()->prepare(
-                    'INSERT INTO users (email, password_hash) VALUES (:email, :password_hash)'
+                $database = auth_database();
+                $existing = $database->prepare(
+                    'SELECT COUNT(*) FROM contact WHERE LOWER(email) = LOWER(:email)'
                 );
-                $statement->execute([
-                    'email' => strtolower(trim($email)),
-                    'password_hash' => password_hash($password, PASSWORD_DEFAULT),
-                ]);
-                session_regenerate_id(true);
-                $_SESSION['user_id'] = (int) auth_database()->lastInsertId();
-                $_SESSION['user_email'] = strtolower(trim($email));
-                unset($_SESSION['csrf_token']);
-                header('Location: ../account.php', true, 303);
-                exit;
+                $existing->execute(['email' => strtolower(trim($email))]);
+                if ((int) $existing->fetchColumn() > 0) {
+                    $error = 'An account with that email already exists.';
+                } else {
+                    $statement = $database->prepare(
+                        'INSERT INTO contact (email, password) VALUES (:email, :password)'
+                    );
+                    $statement->execute([
+                        'email' => strtolower(trim($email)),
+                        'password' => password_hash($password, PASSWORD_DEFAULT),
+                    ]);
+                    session_regenerate_id(true);
+                    $_SESSION['user_id'] = (int) $database->lastInsertId();
+                    $_SESSION['user_email'] = strtolower(trim($email));
+                    unset($_SESSION['csrf_token']);
+                    header('Location: ../account.php', true, 303);
+                    exit;
+                }
             } catch (PDOException $exception) {
                 if ($exception->getCode() === '23000') {
                     $error = 'An account with that email already exists.';
                 } else {
                     error_log('Local account registration error: ' . $exception->getMessage());
-                    $error = 'The local account database could not be opened.';
+                    $error = 'The MySQL account table could not be opened.';
                 }
             }
         }

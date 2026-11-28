@@ -23,23 +23,27 @@ function auth_database(): PDO
         return $database;
     }
 
-    $dataRoot = getenv('LOCALAPPDATA') ?: sys_get_temp_dir();
-    $directory = $dataRoot . DIRECTORY_SEPARATOR . 'CaliberHamilton';
-    if (!is_dir($directory) && !mkdir($directory, 0700, true) && !is_dir($directory)) {
-        throw new RuntimeException('Unable to create the local account data directory.');
+    $host = getenv('CALIBER_DB_HOST') ?: '127.0.0.1';
+    $name = getenv('CALIBER_DB_NAME') ?: 'db1';
+    $user = getenv('CALIBER_DB_USER') ?: 'root';
+    $password = getenv('CALIBER_DB_PASSWORD');
+    if ($password === false) {
+        $password = '';
     }
 
-    $database = new PDO('sqlite:' . $directory . DIRECTORY_SEPARATOR . 'accounts.sqlite');
-    $database->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
-    $database->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);
-    $database->exec('PRAGMA busy_timeout = 5000');
-    $database->exec(
-        'CREATE TABLE IF NOT EXISTS users (
-            id INTEGER PRIMARY KEY AUTOINCREMENT,
-            email TEXT NOT NULL UNIQUE,
-            password_hash TEXT NOT NULL,
-            created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
-        )'
+    if (!preg_match('/^[A-Za-z0-9_]+$/D', $name)) {
+        throw new RuntimeException('The MySQL database name is invalid.');
+    }
+
+    $database = new PDO(
+        'mysql:host=' . $host . ';dbname=' . $name . ';charset=utf8mb4',
+        $user,
+        $password,
+        [
+            PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+            PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+            PDO::ATTR_EMULATE_PREPARES => false,
+        ]
     );
 
     return $database;
