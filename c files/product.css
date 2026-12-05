@@ -1,7 +1,7 @@
 body{
     margin: 0;
     min-height: 100vh;
-    background-image: url("../images/bg.png");
+    background-color: #acabab;
     background-repeat: no-repeat;
     background-position: center;
     background-attachment: fixed;
@@ -11,23 +11,23 @@ body{
 
 .container1{
     position: relative;
-    left: 20px;
-    top: 100px;
-    width: calc(100% - 40px);
-    max-width: 1000px;
-    min-height: 400px;
-    height: auto;
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 20px;
-    padding: 20px;
-    background: rgba(179, 136, 136, 0.85);
-    box-shadow: 0 10px 20px rgba(0,0,0,.3);
-    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    min-height: 100vh;
     box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    gap: 30px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.85);
+    z-index: 1;
 }
 
 .card{
+    flex: 1 1 180px;
+    min-width: 0;
     background-color: rgb(11, 11, 11);
     border-radius: 8px;
     overflow: hidden;
@@ -68,15 +68,21 @@ body{
     .container1 {
         left: 0;
         top: 24px;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
         margin: 0 auto 48px;
+    }
+
+    .card {
+        flex-basis: calc((100% - 30px) / 2);
     }
 }
 
 @media (max-width: 420px) {
     .container1 {
-        width: calc(100% - 24px);
-        grid-template-columns: 1fr;
+        width: 100%;
         padding: 12px;
+    }
+
+    .card {
+        flex-basis: 100%;
     }
 }
