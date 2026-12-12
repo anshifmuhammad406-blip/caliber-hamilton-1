@@ -3,14 +3,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Users | Caliber Hamilton</title>
+    <meta name="theme-color" content="#f4f1ea">
+    <meta name="description" content="Your Caliber Hamilton account hub for orders, products, and store updates.">
+    <title>My Account | Caliber Hamilton</title>
+    <script src="../js files/theme.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="../c files/users.css">
+    <link rel="stylesheet" href="../c files/theme.css">
 </head>
-<body>
-    <main class="page">
-        <h1>Users</h1>
-        <p>User accounts are not available yet.</p>
-        <a href="../index.html">Back to home</a>
+<body class="account-page">
+    <header class="site-header" id="top">
+        <a class="brand" href="../index.html" aria-label="Caliber Hamilton home">
+            <span class="brand-mark">CH</span>
+            <span class="brand-name">CALIBER HAMILTON</span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="../index.html">Home</a>
+            <a href="product.html">Products</a>
+            <a href="about.html">About</a>
+        </nav>
+        <div class="header-actions">
+            <a class="icon-button active" href="users.html" aria-label="Account" aria-current="page"><i class="fa-regular fa-user" aria-hidden="true"></i></a>
+            <a class="icon-button" href="orders.html" aria-label="Shopping bag"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="account-hero" aria-labelledby="account-title">
+            <div class="account-hero-copy">
+                <p class="eyebrow"><span class="eyebrow-mark"></span> YOUR CALIBER</p>
+                <h1 id="account-title">Make it<br>yours.</h1>
+                <p class="account-lead">Your place to keep up with orders, discover new arrivals, and find the everyday tech that feels right for you.</p>
+                <a class="account-primary" href="product.html">Explore products <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+            <div class="account-hero-art" aria-hidden="true">
+                <div class="account-orbit orbit-one"></div>
+                <div class="account-orbit orbit-two"></div>
+                <div class="account-profile-icon"><i class="fa-regular fa-user"></i></div>
+                <span class="account-art-caption">A little more personal.</span>
+            </div>
+        </section>
+
+        <section class="account-content" aria-labelledby="account-links-title">
+            <div class="account-section-heading">
+                <div>
+                    <p class="eyebrow">QUICK LINKS</p>
+                    <h2 id="account-links-title">What would you like to do?</h2>
+                </div>
+                <p>Find your way around Caliber Hamilton.</p>
+            </div>
+            <div class="account-link-grid">
+                <a class="account-link-card" href="orders.html">
+                    <span class="account-link-icon"><i class="fa-solid fa-box-open" aria-hidden="true"></i></span>
+                    <span class="account-link-kicker">YOUR PURCHASES</span>
+                    <strong>View orders</strong>
+                    <span class="account-link-description">Check the orders page for your purchase history.</span>
+                    <i class="fa-solid fa-arrow-right account-card-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="account-link-card" href="product.html">
+                    <span class="account-link-icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span>
+                    <span class="account-link-kicker">THE COLLECTION</span>
+                    <strong>Browse products</strong>
+                    <span class="account-link-description">Explore mobile, audio, wearables, and more.</span>
+                    <i class="fa-solid fa-arrow-right account-card-arrow" aria-hidden="true"></i>
+                </a>
+                <a class="account-link-card" href="about.html">
+                    <span class="account-link-icon"><i class="fa-regular fa-heart" aria-hidden="true"></i></span>
+                    <span class="account-link-kicker">OUR STORY</span>
+                    <strong>Meet Caliber</strong>
+                    <span class="account-link-description">Learn about our approach to everyday technology.</span>
+                    <i class="fa-solid fa-arrow-right account-card-arrow" aria-hidden="true"></i>
+                </a>
+            </div>
+            <aside class="account-status" aria-label="Account sign-in status">
+                <span class="status-icon"><i class="fa-solid fa-circle-info" aria-hidden="true"></i></span>
+                <div>
+                    <h3>Looking for sign-in?</h3>
+                    <p>Visit the sign-in page for the latest account status. Authentication and profile creation are not connected yet.</p>
+                </div>
+                <a href="login.html">Open sign-in <span aria-hidden="true">→</span></a>
+            </aside>
+        </section>
     </main>
+
+    <footer class="site-footer">
+        <a class="brand" href="../index.html" aria-label="Caliber Hamilton home">
+            <span class="brand-mark">CH</span>
+            <span class="brand-name">CALIBER HAMILTON</span>
+        </a>
+        <p>Considered technology for everyday life.</p>
+        <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
 </body>
 </html>

@@ -3,40 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#282727">
-    <title>login page</title>
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
+    <meta name="theme-color" content="#f4f1ea">
+    <meta name="description" content="Sign in to your Caliber Hamilton account.">
+    <title>Sign In | Caliber Hamilton</title>
+    <script src="../js files/theme.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="../c files/login.css">
+    <link rel="stylesheet" href="../c files/theme.css">
 </head>
-<body>
-      <div class="loader-container" id="loader-container">
-        <div class="loader"></div>
-        <h3>Loading...</h3>
-        <p>Please wait while we prepare everything.</p>
-    </div>
+<body class="login-page">
+    <header class="site-header" id="top">
+        <a class="brand" href="../index.html" aria-label="Caliber Hamilton home">
+            <span class="brand-mark">CH</span>
+            <span class="brand-name">CALIBER HAMILTON</span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="../index.html">Home</a>
+            <a href="product.html">Products</a>
+            <a href="about.html">About</a>
+        </nav>
+        <div class="header-actions">
+            <a class="icon-button active" href="users.html" aria-label="Account"><i class="fa-regular fa-user" aria-hidden="true"></i></a>
+            <a class="icon-button" href="orders.html" aria-label="Orders"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></a>
+        </div>
+    </header>
 
+    <main class="login-main">
+        <section class="login-card" aria-labelledby="login-title">
+            <div class="login-card-copy">
+                <p class="eyebrow"><span class="eyebrow-mark"></span> YOUR CALIBER</p>
+                <h1 id="login-title">Welcome<br>back.</h1>
+                <p class="login-description">Sign in to keep your Caliber Hamilton experience close at hand.</p>
+                <div class="login-status" role="status">
+                    <span><i class="fa-solid fa-lock" aria-hidden="true"></i></span>
+                    <div>
+                        <strong>Sign-in is not connected yet</strong>
+                        <p>Account authentication is still being set up. Your details are not collected or stored on this page.</p>
+                    </div>
+                </div>
+                <button class="login-button" type="button" disabled>Sign in <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                <p class="login-footnote">You can still browse the collection and visit the orders page.</p>
+            </div>
+            <div class="login-card-art" aria-hidden="true">
+                <div class="login-art-glow"></div>
+                <img src="../images/watch.png" alt="">
+                <span>MADE FOR YOUR EVERYDAY</span>
+            </div>
+        </section>
+        <nav class="login-links" aria-label="More Caliber Hamilton links">
+            <a href="users.html">Back to account hub</a>
+            <a href="product.html">Browse products</a>
+            <a href="../index.html">Return home</a>
+        </nav>
+    </main>
 
-  <div class="container" id="content" style="display: none;">
-    <h2>Login</h2>
-    <p>Enter your email address and password to continue.</p>
-    <p>Login is temporarily unavailable.</p>
-    <div>
-      <div class="inputBox">
-        <input type="email" id="email" placeholder="Enter your email" disabled>
-        <label for="email"></label>
-      </div>
-      <div class="inputBox">
-        <input type="password" id="password" placeholder="Enter your password" disabled>
-        <label for="password"></label>
-      </div>
-      <input type="button" value="Login" disabled>
-    </div>
-  </div>
-  <div>
-    <script src="../js files/loading.js"></script>
-  </div>
+    <footer class="site-footer">
+        <a class="brand" href="../index.html" aria-label="Caliber Hamilton home">
+            <span class="brand-mark">CH</span>
+            <span class="brand-name">CALIBER HAMILTON</span>
+        </a>
+        <p>Considered technology for everyday life.</p>
+        <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
 </body>
+</html>

@@ -3,12 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#111111">
+    <meta name="theme-color" content="#f8f7f3">
     <meta name="description" content="Caliber Hamilton — premium technology and everyday essentials.">
     <title>Caliber Hamilton | Premium Technology</title>
-    <script src="js files/banna.js" data-credit="false" data-auto-scroll="true"></script>
+    <script src="js files/theme.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="c files/style.css">
+    <link rel="stylesheet" href="c files/theme.css">
 </head>
 <body>
     <header class="site-header">
@@ -22,6 +23,9 @@
             <a href="sub htmls/about.html">About</a>
         </nav>
         <div class="header-actions">
+            <a class="icon-button" href="sub htmls/product.html#collection" aria-label="Search products">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </a>
             <a class="icon-button" href="sub htmls/users.html" aria-label="Account">
                 <i class="fa-regular fa-user"></i>
             </a>
@@ -38,6 +42,12 @@
                 <p class="eyebrow">NEW COLLECTION · 2026</p>
                 <h1>Designed for the way you move.</h1>
                 <p class="hero-description">Discover considered technology, refined accessories, and everyday essentials built for modern life.</p>
+                <form class="home-search" action="sub htmls/product.html" method="get" role="search">
+                    <label class="sr-only" for="home-product-search">Search products</label>
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    <input id="home-product-search" type="search" name="q" placeholder="Search products...">
+                    <button type="submit">Search</button>
+                </form>
                 <div class="hero-actions">
                     <a class="button button-dark" href="sub htmls/product.html">Shop collection <i class="fa-solid fa-arrow-right"></i></a>
                     <a class="text-link" href="sub htmls/about.html">Our story</a>
@@ -66,26 +76,77 @@
                     <p>Immerse yourself</p>
                     <h2>Audio</h2>
                 </div>
-                <a href="sub htmls/headphones.html" aria-label="Shop audio"><i class="fa-solid fa-arrow-right"></i></a>
+                <a href="sub htmls/product.html?category=audio#collection" aria-label="Shop audio"><i class="fa-solid fa-arrow-right"></i></a>
             </article>
             <article>
                 <span class="category-number">02</span>
+                <img src="images/i phone bg re.png" alt="Smartphone">
+                <div><p>Stay connected</p><h2>Mobile</h2></div>
+                <a href="sub htmls/product.html?category=mobile#collection" aria-label="Shop mobile"><i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+            <article>
+                <span class="category-number">03</span>
                 <img src="images/watch.png" alt="Smart watch">
                 <div>
                     <p>Built for your day</p>
                     <h2>Wearables</h2>
                 </div>
-                <a href="sub htmls/product.html" aria-label="Shop wearables"><i class="fa-solid fa-arrow-right"></i></a>
+                <a href="sub htmls/product.html?category=wearables#collection" aria-label="Shop wearables"><i class="fa-solid fa-arrow-right"></i></a>
             </article>
             <article>
-                <span class="category-number">03</span>
+                <span class="category-number">04</span>
                 <img src="images/camera.png" alt="Digital camera">
                 <div>
                     <p>Capture every detail</p>
-                    <h2>Capture</h2>
+                    <h2>Camera</h2>
                 </div>
-                <a href="sub htmls/product.html" aria-label="Shop cameras"><i class="fa-solid fa-arrow-right"></i></a>
+                <a href="sub htmls/product.html?category=camera#collection" aria-label="Shop cameras"><i class="fa-solid fa-arrow-right"></i></a>
             </article>
+            <article>
+                <span class="category-number">05</span>
+                <img src="images/Laptop.jpeg" alt="Laptop computer">
+                <div><p>Get things done</p><h2>Computers</h2></div>
+                <a href="sub htmls/product.html?category=work#collection" aria-label="Shop computers"><i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+            <article>
+                <span class="category-number">06</span>
+                <img src="images/PS5 PRO.jpeg" alt="Game console">
+                <div><p>Play your way</p><h2>Gaming</h2></div>
+                <a href="sub htmls/product.html?category=gaming#collection" aria-label="Shop gaming"><i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+            <article>
+                <span class="category-number">07</span>
+                <img src="images/airpods.png" alt="Wireless earbuds">
+                <div><p>Go beyond</p><h2>Immersive</h2></div>
+                <a href="sub htmls/product.html?category=immersive#collection" aria-label="Shop immersive technology"><i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+            <article>
+                <span class="category-number">08</span>
+                <img src="images/Amazon Echo Dot (3rd Gen) by Amazon.jpeg" alt="Smart speaker">
+                <div><p>Make home smarter</p><h2>Smart Home</h2></div>
+                <a href="sub htmls/product.html?category=smart%20home#collection" aria-label="Shop smart home"><i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+            <article>
+                <span class="category-number">09</span>
+                <img src="images/Rapid Attach Wireless Charger Bank.jpeg" alt="Wireless charging accessory">
+                <div><p>Little things, big help</p><h2>Accessories</h2></div>
+                <a href="sub htmls/product.html?category=accessories#collection" aria-label="Shop accessories"><i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+        </section>
+
+        <section class="brand-strip" aria-label="Brands in our collection">
+            <p>BRANDS IN THE EDIT</p>
+            <div class="brand-logos">
+                <span class="brand-logo"><img src="https://cdn.simpleicons.org/apple/66665f" alt="Apple" loading="lazy"></span>
+                <span class="brand-logo"><img src="https://cdn.simpleicons.org/samsung/66665f" alt="Samsung" loading="lazy"></span>
+                <span class="brand-logo brand-logo-realme" aria-label="realme">realme</span>
+                <span class="brand-logo"><img src="https://cdn.simpleicons.org/google/66665f" alt="Google" loading="lazy"></span>
+                <span class="brand-logo"><img src="https://cdn.simpleicons.org/sony/66665f" alt="Sony" loading="lazy"></span>
+                <span class="brand-logo"><img src="https://cdn.simpleicons.org/lenovo/66665f" alt="Lenovo" loading="lazy"></span>
+                <span class="brand-logo"><img src="https://cdn.simpleicons.org/vivo/66665f" alt="vivo" loading="lazy"></span>
+                <span class="brand-logo"><img src="https://cdn.simpleicons.org/jbl/66665f" alt="JBL" loading="lazy"></span>
+                <span class="brand-logo"><img src="https://cdn.simpleicons.org/asus/66665f" alt="ASUS" loading="lazy"></span>
+            </div>
         </section>
 
         <section class="featured">

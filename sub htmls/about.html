@@ -3,15 +3,105 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>about us</title>
-
-    <!-- Font Awesome -->
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
+    <meta name="theme-color" content="#f4f1ea">
+    <meta name="description" content="Meet Caliber Hamilton. Discover our point of view on considered technology, useful design, and everyday essentials.">
+    <title>About Us | Caliber Hamilton</title>
+    <script src="../js files/theme.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="../c files/about.css">
+    <link rel="stylesheet" href="../c files/theme.css">
 </head>
-<body>
-    <div>
-           <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d7812.763323688844!2d76.07302899999999!3d11.738140000000008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1785758591035!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-    </div>
+<body class="about-page">
+    <header class="site-header" id="top">
+        <a class="brand" href="../index.html" aria-label="Caliber Hamilton home">
+            <span class="brand-mark">CH</span>
+            <span class="brand-name">CALIBER HAMILTON</span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="../index.html">Home</a>
+            <a href="product.html">Products</a>
+            <a class="active" href="about.html" aria-current="page">About</a>
+        </nav>
+        <div class="header-actions">
+            <a class="icon-button" href="users.html" aria-label="Account"><i class="fa-regular fa-user" aria-hidden="true"></i></a>
+            <a class="icon-button" href="orders.html" aria-label="Shopping bag"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="about-hero" aria-labelledby="about-title">
+            <div class="about-hero-copy">
+                <p class="eyebrow"><span class="eyebrow-mark"></span> A LITTLE ABOUT US</p>
+                <h1 id="about-title">Good things<br>fit your life.</h1>
+                <p class="about-intro">We believe the things you use every day should feel considered. Caliber Hamilton brings together technology and essentials chosen to make modern life a little more effortless.</p>
+                <a class="hero-link" href="product.html">Explore the collection <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="about-hero-art" aria-label="A selection of everyday technology">
+                <div class="art-glow"></div>
+                <span class="art-index">THE EVERYDAY EDIT / 01</span>
+                <img class="about-phone" src="../images/i phone bg re.png" alt="Smartphone from the Caliber Hamilton collection">
+                <img class="about-watch" src="../images/watch.png" alt="Smartwatch from the Caliber Hamilton collection">
+                <span class="art-caption">Technology, made personal.</span>
+            </div>
+        </section>
+
+        <section class="about-story" aria-labelledby="story-title">
+            <div class="story-label">
+                <p class="eyebrow">OUR POINT OF VIEW</p>
+                <span class="story-number">01 / 03</span>
+            </div>
+            <div class="story-copy">
+                <h2 id="story-title">Useful by nature.<br>Thoughtful by design.</h2>
+                <p>Technology is part of nearly every moment, from the first alarm in the morning to the last playlist at night. We created Caliber Hamilton around a simple idea: finding the right everyday pieces should feel clear, inspiring, and uncomplicated.</p>
+                <p>Our collection brings together mobile, audio, wearables, and more. We look for products that balance useful features with a design that feels at home in your day.</p>
+            </div>
+        </section>
+
+        <section class="about-values" aria-labelledby="values-title">
+            <div class="values-heading">
+                <p class="eyebrow">THE CALIBER WAY</p>
+                <h2 id="values-title">A better kind of everyday.</h2>
+            </div>
+            <div class="value-grid">
+                <article class="value-card">
+                    <span class="value-icon" aria-hidden="true"><i class="fa-solid fa-compass"></i></span>
+                    <p class="value-index">01 — CURATED</p>
+                    <h3>Choice with a point of view.</h3>
+                    <p>A considered edit across technology and essentials, so you can spend less time searching and more time finding what fits.</p>
+                </article>
+                <article class="value-card">
+                    <span class="value-icon" aria-hidden="true"><i class="fa-regular fa-lightbulb"></i></span>
+                    <p class="value-index">02 — PRACTICAL</p>
+                    <h3>Made for real routines.</h3>
+                    <p>From your commute to your quiet moments, we focus on pieces with features that earn their place in everyday life.</p>
+                </article>
+                <article class="value-card">
+                    <span class="value-icon" aria-hidden="true"><i class="fa-regular fa-heart"></i></span>
+                    <p class="value-index">03 — PERSONAL</p>
+                    <h3>Technology that feels like you.</h3>
+                    <p>Useful can be beautiful, too. Explore products that bring together thoughtful details and a style of their own.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="about-cta" aria-labelledby="cta-title">
+            <p class="eyebrow">FIND YOUR EVERYDAY FAVORITE</p>
+            <h2 id="cta-title">Make room for good design.</h2>
+            <p>Explore technology and essentials selected for the way you move through your day.</p>
+            <a class="button button-dark" href="product.html">Shop the collection <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand" href="../index.html" aria-label="Caliber Hamilton home">
+            <span class="brand-mark">CH</span>
+            <span class="brand-name">CALIBER HAMILTON</span>
+        </a>
+        <p>Considered technology for everyday life.</p>
+        <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
 </body>
+</html>

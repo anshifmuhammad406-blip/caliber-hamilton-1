@@ -1,0 +1,104 @@
+@font-face {
+    font-family: "Amoria";
+    src: url("../amoria/AMORIA.otf") format("opentype");
+    font-display: swap;
+}
+
+.brand-name { font-family: "Amoria", "Manrope", sans-serif !important; font-weight: 400 !important; letter-spacing: .045em !important; }
+.theme-toggle { cursor: pointer; background: transparent; color: inherit; font: inherit; }
+.theme-toggle:hover { background: var(--ink); color: var(--white); }
+.theme-toggle:focus-visible { outline: 2px solid #829374; outline-offset: 3px; }
+.theme-toggle-floating { position: fixed; right: 22px; bottom: 22px; z-index: 50; width: 46px; height: 46px; display: grid; place-items: center; border: 1px solid #dedbd2; border-radius: 50%; background: #fff; color: #171714; box-shadow: 0 6px 24px rgba(0,0,0,.16); }
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+    --ink: #f0efe9;
+    --muted: #b0afa6;
+    --cream: #24251f;
+    --paper: #1a1b18;
+    --line: #41423b;
+    --white: #fff;
+    --sage: #394638;
+}
+
+html[data-theme="dark"] body { background: #141512; color: var(--ink); }
+html[data-theme="dark"] .page { background: #1b1c19; color: var(--ink); }
+html[data-theme="dark"] .page a { color: #c7d5bb; }
+html[data-theme="dark"] .container { background-color: rgba(24, 25, 22, .88); color: var(--ink); }
+html[data-theme="dark"] .container p { color: #deddd5; }
+html[data-theme="dark"] .container h2 { color: #e27f7f; }
+html[data-theme="dark"] .theme-toggle-floating { background: #1b1c19; color: var(--ink); border-color: #41423b; }
+html[data-theme="dark"] .login-main { background: #20211d; }
+html[data-theme="dark"] .login-card { background: #171815; }
+html[data-theme="dark"] .login-card-copy .eyebrow,
+html[data-theme="dark"] .login-description,
+html[data-theme="dark"] .login-footnote,
+html[data-theme="dark"] .login-links { color: #b8b7ae; }
+html[data-theme="dark"] .login-status { background: #20221d; border-color: #41423b; }
+html[data-theme="dark"] .login-status > span { background: #394638; }
+html[data-theme="dark"] .login-button { background: #3a3b35; color: #aaa99f; }
+html[data-theme="dark"] .login-card-art { background: #30372f; }
+html[data-theme="dark"] .login-card-art > span { color: #d5d8cf; }
+html[data-theme="dark"] .site-header,
+html[data-theme="dark"] .site-footer { background: #171815; border-color: #34352f; }
+html[data-theme="dark"] .site-header .main-nav a::after { background: var(--ink); }
+html[data-theme="dark"] .icon-button { border-color: #41423b; }
+html[data-theme="dark"] .brand-mark { border-color: #f0efe9; }
+html[data-theme="dark"] .hero-description,
+html[data-theme="dark"] .featured-copy > p:not(.eyebrow) { color: #c3c1b8; }
+html[data-theme="dark"] .button-dark,
+html[data-theme="dark"] .button-light { background: #171815; color: #f0efe9; }
+html[data-theme="dark"] .button-dark:hover,
+html[data-theme="dark"] .button-light:hover { background: #30322d; }
+html[data-theme="dark"] .floating-card { background: rgba(27, 28, 25, .92); border-color: #41423b; box-shadow: 0 12px 30px rgba(0, 0, 0, .28); }
+html[data-theme="dark"] .floating-card strong { color: #f0efe9; }
+html[data-theme="dark"] .hero,
+html[data-theme="dark"] .catalog-hero,
+html[data-theme="dark"] .about-hero,
+html[data-theme="dark"] .account-hero { background: #24251f; }
+html[data-theme="dark"] .about-hero-copy .eyebrow,
+html[data-theme="dark"] .account-hero-copy .eyebrow,
+html[data-theme="dark"] .about-intro,
+html[data-theme="dark"] .account-lead { color: #c3c1b8; }
+html[data-theme="dark"] .category-strip article { background: #1b1c19; border-color: #383932; }
+html[data-theme="dark"] .brand-strip { background: #171815; border-color: #34352f; }
+html[data-theme="dark"] .brand-strip > p { color: #b0afa6; }
+html[data-theme="dark"] .brand-logo img { filter: grayscale(1) invert(1); opacity: .78; }
+html[data-theme="dark"] .brand-logo:hover img { filter: grayscale(1) invert(1); opacity: 1; }
+html[data-theme="dark"] .brand-logo-realme { color: #d3d2c9; opacity: .78; }
+html[data-theme="dark"] .story-banner { background: #20221d; color: var(--ink); }
+html[data-theme="dark"] .story-banner p { color: #c3c1b8; }
+html[data-theme="dark"] .about-values,
+html[data-theme="dark"] .account-link-card:hover { background: var(--paper); }
+html[data-theme="dark"] .about-cta { background: #354333; }
+html[data-theme="dark"] .about-cta .eyebrow,
+html[data-theme="dark"] .about-cta > p:not(.eyebrow) { color: #e1e4dc; }
+html[data-theme="dark"] .about-hero-art,
+html[data-theme="dark"] .account-hero-art { background: #30372f; }
+html[data-theme="dark"] .account-profile-icon { background: rgba(20, 21, 18, .58); color: #c9d3c2; }
+html[data-theme="dark"] .account-status { background: #1b1c19; }
+html[data-theme="dark"] .account-link-card { background: #171815; }
+html[data-theme="dark"] .account-link-card:hover { background: #20221d; }
+html[data-theme="dark"] .product-art { background-color: #252722; }
+html[data-theme="dark"] .product-label { background: rgba(20, 21, 18, .86); color: #e3e2da; }
+html[data-theme="dark"] .catalog-search,
+html[data-theme="dark"] .category-filter { background: #1b1c19; color: var(--ink); }
+html[data-theme="dark"] .catalog-search input { color: var(--ink); }
+html[data-theme="dark"] .catalog-search input::placeholder { color: #a5a49b; }
+html[data-theme="dark"] .category-filter:hover,
+html[data-theme="dark"] .category-filter.is-active,
+html[data-theme="dark"] .catalog-search button { background: #e5e4dc; color: #171815; }
+html[data-theme="dark"] .category-filter:hover,
+html[data-theme="dark"] .category-filter.is-active { border-color: #e5e4dc; }
+html[data-theme="dark"] .home-search { border-color: #4b4b43; background: rgba(20, 21, 18, .65); }
+html[data-theme="dark"] .home-search input { color: var(--ink); }
+html[data-theme="dark"] .home-search input::placeholder { color: #aaa99f; }
+html[data-theme="dark"] .home-search button { background: #e5e4dc; color: #171815; }
+html[data-theme="dark"] .about-story p,
+html[data-theme="dark"] .value-card > p:last-child { color: #b8b7ae; }
+html[data-theme="dark"] .value-icon,
+html[data-theme="dark"] .account-link-icon { border-color: #4a4b44; }
+
+@media (prefers-reduced-motion: reduce) {
+    .theme-toggle { transition: none !important; }
+}
