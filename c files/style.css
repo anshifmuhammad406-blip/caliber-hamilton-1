@@ -110,6 +110,22 @@ img {
     gap: 8px;
 }
 
+.header-signin {
+    min-height: 42px;
+    padding: 0 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-radius: 3px;
+    background: var(--ink);
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.header-signin:hover { background: #383a34; }
+
 .icon-button {
     width: 42px;
     height: 42px;
@@ -240,6 +256,24 @@ img {
     background: var(--ink);
     color: var(--white);
 }
+
+.button-signin { border: 1px solid var(--ink); background: #fff; color: var(--ink); }
+.button-signin:hover { background: #e9eee5; }
+
+.add-to-cart-button {
+    width: 100%;
+    min-height: 44px;
+    margin-top: 15px;
+    border: 1px solid var(--ink);
+    background: var(--ink);
+    color: white;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s ease, color .2s ease;
+}
+.add-to-cart-button:hover { background: #e9eee5; color: var(--ink); }
 
 .text-link {
     display: inline-flex;
@@ -624,6 +658,8 @@ img {
     .brand-name { display: inline-block; max-width: 108px; font-size: 8px; letter-spacing: .08em; }
     .header-actions { gap: 6px; }
     .header-actions .icon-button { width: 36px; height: 36px; font-size: 14px; }
+    .header-actions > .icon-button[aria-label="Search products"] { display: none; }
+    .header-signin { min-height: 36px; padding: 0 10px; font-size: 11px; }
 
     .main-nav {
         display: none;

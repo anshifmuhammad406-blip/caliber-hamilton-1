@@ -29,10 +29,11 @@
             <a class="icon-button" href="sub htmls/users.html" aria-label="Account">
                 <i class="fa-regular fa-user"></i>
             </a>
-            <a class="icon-button bag-button" href="sub htmls/orders.html" aria-label="Shopping bag">
+            <a class="icon-button bag-button" href="sub htmls/cart.html" aria-label="Shopping cart">
                 <i class="fa-solid fa-bag-shopping"></i>
-                <span>0</span>
+                <span data-cart-count>0</span>
             </a>
+            <a class="header-signin" href="sub htmls/login.html"><i class="fa-regular fa-user" aria-hidden="true"></i> Sign in</a>
         </div>
     </header>
 
@@ -50,6 +51,7 @@
                 </form>
                 <div class="hero-actions">
                     <a class="button button-dark" href="sub htmls/product.html">Shop collection <i class="fa-solid fa-arrow-right"></i></a>
+                    <a class="button button-signin" href="sub htmls/login.html"><i class="fa-regular fa-user" aria-hidden="true"></i> Sign in</a>
                     <a class="text-link" href="sub htmls/about.html">Our story</a>
                 </div>
             </div>
@@ -217,14 +219,17 @@
         </a>
         <div class="footer-links">
             <a href="sub htmls/product.html">Products</a>
+            <a href="sub htmls/cart.html">Cart</a>
             <a href="sub htmls/users.html">Account</a>
             <a href="sub htmls/orders.html">Orders</a>
             <a href="sub htmls/about.html">About</a>
+            <a href="user-flow.html">User flow</a>
         </div>
         <div class="social-links">
             <a href="https://www.instagram.com/CaliberHamilton" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
             <a href="https://www.facebook.com/CaliberHamilton" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
         </div>
     </footer>
+    <script src="js files/cart.js"></script>
 </body>
 </html>

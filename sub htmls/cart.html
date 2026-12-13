@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8f7f3">
+    <title>Your Cart | Caliber Hamilton</title>
+    <script src="../js files/theme.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../c files/cart.css">
+    <link rel="stylesheet" href="../c files/theme.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="../index.html" aria-label="Caliber Hamilton home"><span class="brand-mark">CH</span><span class="brand-name">CALIBER HAMILTON</span></a>
+        <nav class="main-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="product.html">Products</a><a href="about.html">About</a></nav>
+        <div class="header-actions">
+            <a class="icon-button" href="users.html" aria-label="Account"><i class="fa-regular fa-user" aria-hidden="true"></i></a>
+            <a class="icon-button bag-button active" href="cart.html" aria-label="Shopping cart" aria-current="page"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i><span data-cart-count>0</span></a>
+            <a class="header-signin" href="login.html">Sign in</a>
+        </div>
+    </header>
+    <main class="cart-page">
+        <div class="cart-heading"><p class="eyebrow">YOUR SELECTION</p><h1>Shopping cart</h1><a href="product.html#collection">Continue shopping <span aria-hidden="true">→</span></a></div>
+        <div class="cart-layout">
+            <section class="cart-items" aria-label="Cart items">
+                <div data-cart-list></div>
+                <div class="cart-empty" data-cart-empty><span class="empty-bag"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></span><h2>Your cart is waiting.</h2><p>Explore the collection and add something you love.</p><a class="button button-dark" href="product.html#collection">Browse products <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+            </section>
+            <aside class="cart-summary" data-cart-summary hidden>
+                <p class="eyebrow">ORDER SUMMARY</p><div class="subtotal"><span>Subtotal</span><strong data-cart-subtotal>$0.00</strong></div>
+                <p class="summary-note">Shipping and taxes are calculated at checkout. Items marked “Price to confirm” need a price before purchase.</p>
+                <a class="button button-dark" href="login.html">Continue to sign in <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </aside>
+        </div>
+    </main>
+    <footer class="cart-footer"><a href="orders.html">View orders</a><a href="../user-flow.html">User flow chart</a><a href="../index.html">Back to home</a></footer>
+    <script src="../js files/cart.js"></script>
+</body>
+</html>

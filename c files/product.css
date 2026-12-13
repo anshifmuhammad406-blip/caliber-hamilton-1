@@ -109,6 +109,11 @@ img {
     gap: 8px;
 }
 
+.header-signin { min-height: 42px; padding: 0 15px; display: inline-flex; align-items: center; gap: 8px; border-radius: 3px; background: var(--ink); color: white; font-size: 12px; font-weight: 700; }
+.header-signin:hover { background: #383a34; }
+.bag-button { position: relative; }
+.bag-button span { position: absolute; top: -5px; right: -4px; min-width: 18px; height: 18px; padding: 0 4px; display: grid; place-items: center; border-radius: 20px; background: #b6ccae; color: var(--ink); font-size: 10px; font-weight: 700; }
+
 .icon-button {
     width: 42px;
     height: 42px;
@@ -376,6 +381,9 @@ img {
 .product-card {
     min-width: 0;
 }
+
+.add-to-cart-button { width: 100%; min-height: 44px; margin-top: 15px; border: 1px solid var(--ink); background: var(--ink); color: white; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; transition: background .2s ease, color .2s ease; }
+.add-to-cart-button:hover { background: #e9eee5; color: var(--ink); }
 
 .product-art {
     position: relative;
